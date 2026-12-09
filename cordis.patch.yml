@@ -1,0 +1,3 @@
+- insert:
+    - id: aurora-workbench
+      name: 'dsh-aurora-workbench'

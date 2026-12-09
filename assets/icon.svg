@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Aurora Workbench">
+  <title>Aurora Workbench</title>
+  <defs>
+    <linearGradient id="aurora-br-icon-bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128">
+      <stop offset="0" stop-color="#0b1719"/>
+      <stop offset="0.55" stop-color="#0d161d"/>
+      <stop offset="1" stop-color="#121225"/>
+    </linearGradient>
+    <radialGradient id="aurora-br-icon-glow-teal" gradientUnits="userSpaceOnUse" cx="28" cy="102" r="62">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora-br-icon-glow-violet" gradientUnits="userSpaceOnUse" cx="100" cy="26" r="66">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aurora-br-icon-mark" gradientUnits="userSpaceOnUse" x1="4.8" y1="26.4" x2="27.4" y2="5.4">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="aurora-br-icon-clip">
+      <rect x="0" y="0" width="128" height="128" rx="28"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#aurora-br-icon-clip)">
+    <rect x="0" y="0" width="128" height="128" fill="url(#aurora-br-icon-bg)"/>
+    <rect x="0" y="0" width="128" height="128" fill="url(#aurora-br-icon-glow-teal)"/>
+    <rect x="0" y="0" width="128" height="128" fill="url(#aurora-br-icon-glow-violet)"/>
+    <g transform="translate(12.8 12.8) scale(3.2)">
+      <ellipse cx="16" cy="16" rx="15.8" ry="10.6" transform="rotate(-33 16 16)" fill="none"
+        stroke="url(#aurora-br-icon-mark)" stroke-width="1.7" stroke-linecap="round" opacity="0.95"/>
+      <rect x="4.8" y="4.8" width="9.6" height="9.6" rx="2.8" fill="url(#aurora-br-icon-mark)"/>
+      <rect x="17.6" y="4.8" width="9.6" height="9.6" rx="2.8" fill="url(#aurora-br-icon-mark)"/>
+      <rect x="4.8" y="17.6" width="9.6" height="9.6" rx="2.8" fill="url(#aurora-br-icon-mark)"/>
+      <rect x="17.6" y="17.6" width="9.6" height="9.6" rx="2.8" fill="url(#aurora-br-icon-mark)"/>
+      <circle cx="29.2" cy="7.4" r="1.8" fill="#5eead4"/>
+      <circle cx="2.8" cy="24.6" r="1.15" fill="#a78bfa"/>
+    </g>
+    <rect x="0.75" y="0.75" width="126.5" height="126.5" rx="27.25" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+  </g>
+</svg>

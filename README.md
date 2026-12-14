@@ -23,7 +23,7 @@ DSH Web GUI 的自研 UI 插件（桌面端 `desktop` profile）。第一版目�
 
 ```
 plugin_manager install_bundle
-  target: C:\Users\LENOVO\Documents\deepseek-harness\default-workspace\workbench-plugin
+  target: C:\Users\YOUR_USERNAME\Documents\deepseek-harness\default-workspace\workbench-plugin
 ```
 
 安装后 Host 行即时生效；浏览器端通常随 HMR 图更新加载，但实测首装/改代码后页面可能收不到新的客户端模块。此时把插件行 `enabled: false` → `enabled: true` 强制重组（或重启桌面端）；**仅刷新页面不够**。卸载：`plugin_manager remove_bundle target: dsh-aurora-workbench`。
@@ -56,7 +56,7 @@ docs/monitor-plan.md      # 监控大屏分阶段规划（v1 → 实时镜像 �
 ## 开发与迭代
 
 ```powershell
-$node = 'C:\Users\LENOVO\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe'
+$node = 'C:\Users\YOUR_USERNAME\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe'
 cd workbench-plugin
 & $node build.mjs      # 拼接 src/* → client.js
 & $node --check client.js
